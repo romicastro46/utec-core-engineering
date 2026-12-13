@@ -35,7 +35,7 @@ class Square:
         if (type(value) is not tuple or len(value) != 2
                 or any(type(i) is not int or i < 0 for i in value)):
             raise TypeError(
-                "position must be a tuple of 2 positive integer")
+                "position must be a tuple of 2 positive integers")
         self.__position = value
 
     def area(self):
